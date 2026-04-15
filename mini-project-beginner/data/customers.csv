@@ -1,0 +1,9 @@
+customer_id,customer_name,email,country,signup_date
+1,Alice Johnson,alice@email.com,USA,2024-01-15
+2,Bob Smith,bob@email.com,Canada,2024-02-20
+3,Charlie Brown,charlie@email.com,USA,2024-03-10
+4,Diana Prince,diana@email.com,UK,2024-01-25
+5,Eva Martinez,eva@email.com,Spain,2024-04-05
+6,Frank Wilson,frank@email.com,USA,2024-02-14
+7,Grace Lee,grace@email.com,Canada,2024-03-30
+8,Henry Davis,henry@email.com,UK,2024-04-12
